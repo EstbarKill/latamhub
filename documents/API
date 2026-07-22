@@ -1,0 +1,8 @@
+Registro
+-POST /auth/register
+
+Login
+-POST /auth/login
+
+Perfil Protegido
+-GET /auth/me

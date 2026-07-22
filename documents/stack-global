@@ -1,0 +1,15 @@
+Tecnología	Versión
+Node	    20 LTS
+pnpm	    9
+Prisma	    6
+NestJS	    11
+Astro	    5
+PostgreSQL	16
+
+
+
+Inicio de WEB
+-pnpm dev
+
+Iniciar API
+-pnpm start:dev
